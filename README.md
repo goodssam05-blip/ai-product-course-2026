@@ -19,5 +19,5 @@ AI 프로덕트 개발자 15일 교육과정 | 대구가톨릭대학교
 | 팀 | 인원 | GitHub | 배포 사이트 |
 |---|---|---|---|
 | 1팀 | 4명 |[주소]https://github.com/HCB22/ai-product-manager | 추후 등록 |
-| 2팀 | 4명 | 추후 등록 | 추후 등록 |
+| 2팀 | 4명 | [주소](https://github.com/JinSeongJae/team-project) |
 | 3팀 | 3명 | [주소](https://github.com/1msuk/AI.TEAM.PORJECT | 추후 등록 |
