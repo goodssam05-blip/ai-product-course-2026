@@ -20,7 +20,7 @@ AI 프로덕트 개발자 15일 교육과정 | 대구가톨릭대학교
 |---|---|---|---|
 | 1팀 | 1명 | [주소](https://github.com/Namjeongjin003/a1111) | 추후 등록 |
 | 2팀 | 1명 | [주소](https://github.com/seonmin11/ai_product_project) | 추후 등록 |
-| 3팀 | 1명 | 추후 등록 | 추후 등록 |
+| 3팀 | 1명 | [주소](https://github.com/gksdn698/AI-Interview-Project) | 추후 등록 |
 | 4팀 | 1명 | [주소](https://github.com/HCB22/ai-productmanager) | 추후 등록 |
 | 5팀 | 3명 | [주소](https://github.com/1msuk/AI.TEAM.PROJECT) | 추후 등록 |
 | 6팀 | 1명 | [주소](https://github.com/JinSeongJae/tough-talk-rehearsal) | 추후 등록 |
