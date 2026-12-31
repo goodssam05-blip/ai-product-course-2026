@@ -1,6 +1,9 @@
 # ai-product-course-2026
 AI 프로덕트 개발자 15일 교육과정 | 대구가톨릭대학교
 
+## 🚀 배포 사이트
+[팀 프로젝트 모음 바로 보기](https://goodssam05-blip.github.io/ai-product-course-2026/)
+
 ## DAY 01 — 오리엔테이션 · 팀 구성 · 문제 발굴
 - [1일차 교육 안내](day01/README.md)
 - [팀별 통합 활동지 (제출용)](day01/worksheet.md)
